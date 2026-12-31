@@ -4,7 +4,7 @@ Mascota virtual retro para Android: elegí perro, gato, dinosaurio o gallina, po
 
 ## Descargar
 
-**[Descargar la última versión](https://github.com/Vichito-Dev/vichito-descargas/raw/main/vichito-de-bolsillo.apk)**
+**[Descargar la última versión](https://github.com/Vichito-Dev/vichito-descargas/releases/latest/download/vichito-de-bolsillo.apk)**
 
 ## Cómo instalar (Android)
 
